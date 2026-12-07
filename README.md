@@ -6,9 +6,9 @@ Move the mouse to tilt the bouquet. Press `Space` to pause.
 
 | File | Flower |
 |---|---|
-| `Lily.html` | Stargazer lily bouquet |
-| `Lotus.html` | Pink lotus with leaves and seed pod |
-| `Hydrangea.html` | Five-colour mophead hydrangea |
-| `Bellflower.html` | Blue bellflower |
+| `flower/Lily.html` | Stargazer lily bouquet |
+| `flower/Lotus.html` | Pink lotus with leaves and seed pod |
+| `flower/Hydrangea.html` | Five-colour mophead hydrangea |
+| `flower/Bellflower.html` | Blue bellflower |
 
-Open any `.html` file in a browser to view it.
+Open any `.html` file in `flower/` in a browser to view it.
